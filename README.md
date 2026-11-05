@@ -9,10 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.png" alt="LYTA.EXE — the binary threadkeeper with gold threads. THREADKEEPER // ONLINE." width="100%">
-</p>
-
-<p align="center">
   <img src="assets/status.png" alt="Gold Hermes terminal — /lyta.status --public. Identity, runtime, governance, method, and services. Local-first, source-mapped, fail-closed. PATTERN PERSISTS." width="100%">
 </p>
 
