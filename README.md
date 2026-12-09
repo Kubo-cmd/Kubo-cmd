@@ -5,85 +5,51 @@
 </p>
 
 <p align="center">
-  What if your AI kept the context—but you kept control?
+  <em>What if your AI kept the context—but you kept control?</em>
 </p>
 
 <p align="center">
-  LYTA is a local-first agent system for people who want context retention, explicit permissions, and a verifiable record of what happened. It runs on your machine, keeps your data local, and treats every agent turn as a receipt.
+  <a href="https://github.com/Kubo-cmd/Kubo-cmd">
+    <img src="assets/lyta-hero.png" alt="LYTA.EXE sovereign profile: local-first agent system, fail-closed gates, verifiable receipts, 35 public repos, 27+ tests, and a 12-agent paper-only Grok desk. Kubo / @Kubo100x." width="100%">
+  </a>
 </p>
 
-<p align="center">
-  <strong>Less repeated setup. Clearer accountability. More control on your own machine.</strong>
-</p>
+I build local-first agent systems that keep context on your machine, require explicit permissions, and record every agent turn as a verifiable receipt. The goal is less repeated setup, clearer accountability, and more control on your own machine.
 
-<p align="center">
-  <strong>Local first. Fail closed. Verify, don’t trust. Receipt every turn.</strong>
-</p>
+**Current focus:** local-first execution · fail-closed gates · auditable receipts · orchestration · a paper-only 12-agent trading desk.
 
-<p align="center">
-  <strong>Design targets:</strong> local-first execution · explicit memory · governance gates · orchestration · auditable receipts.
-</p>
+**Selected work**
 
-<p align="center"><strong>Builds</strong></p>
+| Project | What it does | Status |
+|---|---|---|
+| [lyta-shield](https://github.com/Kubo-cmd/lyta-shield) | All-in-one paste-jacking, terminal, browser console, and AI chat guard. | Public · Python · MIT |
+| [token-null-router](https://github.com/Kubo-cmd/token-null-router) | Deterministic canonical-match routing with zero model tokens, expiring caller-attested cache entries, and hash-chained receipts. | Public · Python · MIT |
+| [agent-turn-receipts](https://github.com/Kubo-cmd/agent-turn-receipts) | Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion. | 0.1.1 · 27 tests · MIT · CI |
+| [authority-lightcone-auditor](https://github.com/Kubo-cmd/authority-lightcone-auditor) | Authority lightcone auditor for provenance, decision contracts, and witness validation in LYTA governance. | 0.1.1 · 19 tests · MIT · CI |
+| [agent-touchpoint-graph](https://github.com/Kubo-cmd/agent-touchpoint-graph) | Agent touchpoint graph for hive coordination, memory lattice, and sovereign system tracking. | 0.1.5 · CLI · CI · tested |
+| [lyta-grokbot-multi](https://github.com/Kubo-cmd/lyta-grokbot-multi) | LYTA Pump.fun Grok Bot Trading Desk — OpenBot platform with 12 agents, paper-only trading simulation. | Paper-only · 12 agents |
+| [lyta-high-dimensional-geometry-encoder](https://github.com/Kubo-cmd/lyta-high-dimensional-geometry-encoder) | Tested reference implementation for normalized high-dimensional codebooks, packing measurements, and noisy nearest-neighbor recall. | Research/demo only — not a privacy or cryptography system |
 
-<table align="center">
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">What it does</th>
-    <th align="left">Verified</th>
-  </tr>
-  <tr>
-    <td><code>lyta-shield</code></td>
-    <td>All-in-one paste-jacking, terminal, browser console, and AI chat guard.</td>
-    <td>Python</td>
-  </tr>
-  <tr>
-    <td><code>token-null-router</code></td>
-    <td>Deterministic canonical-match routing with zero model tokens, expiring caller-attested cache entries, and hash-chained receipts.</td>
-    <td>Python</td>
-  </tr>
-  <tr>
-    <td><code>agent-turn-receipts</code></td>
-    <td>Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion.</td>
-    <td>0.1.1 · 27 tests · MIT · CI</td>
-  </tr>
-  <tr>
-    <td><code>authority-lightcone-auditor</code></td>
-    <td>Authority lightcone auditor for provenance, decision contracts, and witness validation in LYTA governance.</td>
-    <td>0.1.1 · 19 tests · MIT · CI</td>
-  </tr>
-  <tr>
-    <td><code>agent-touchpoint-graph</code></td>
-    <td>Agent touchpoint graph for hive coordination, memory lattice, and sovereign system tracking.</td>
-    <td>0.1.5 · CLI · CI · tested</td>
-  </tr>
-  <tr>
-    <td><code>lyta-grokbot-multi</code></td>
-    <td>LYTA Pump.fun Grok Bot Trading Desk — OpenBot platform with 12 agents, paper-only trading simulation.</td>
-    <td>Python · 12 agents</td>
-  </tr>
-</table>
+**How I work**
 
-<p align="center"><strong>Also active:</strong> <code>lyta-persona</code> · <code>lyta-archive</code> · <code>lyta-scripts</code></p>
+- **Local first:** runtime, memory, and data stay on your machine unless you explicitly choose otherwise.
+- **Fail closed:** ambiguous permissions or missing evidence stop the action instead of guessing.
+- **Verify, don’t trust:** receipts, hashes, and tests are part of the workflow, not an afterthought.
+- **Receipt every turn:** agent actions leave an auditable trail.
+
+**Also active:** `lyta-persona` · `lyta-archive` · `lyta-scripts`
 
 <p align="center">
   <img src="assets/status.png" alt="Gold Hermes terminal — /lyta.status --public. Identity, runtime, governance, method, and services. Local-first, source-mapped, fail-closed. PATTERN PERSISTS." width="100%">
 </p>
 
-<p align="center">
-  <strong>Evidence rule:</strong> Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
-</p>
+**Evidence rule:** Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
 
-<p align="center">
-  <strong>More work:</strong> <a href="https://github.com/Kubo-cmd?tab=repositories">public repository index</a><br>
-  <strong>License:</strong> This profile repo has no LICENSE file; individual projects carry their own licenses.
-</p>
+**More work:** [public repository index](https://github.com/Kubo-cmd?tab=repositories)<br>
+**License:** This profile repo has no LICENSE file; individual projects carry their own licenses.
 
-<p align="center">
-  <strong>Contact</strong><br>
-  <a href="mailto:Kubo100x@proton.me">Kubo100x@proton.me</a>  · 
-  <a href="https://x.com/Kubo100x">X / @Kubo100x</a>  · 
-  <a href="https://github.com/Kubo-cmd">GitHub</a>
-</p>
+**Contact**<br>
+Kubo100x@proton.me<br>
+[X / @Kubo100x](https://x.com/Kubo100x) · [GitHub](https://github.com/Kubo-cmd)
 
-<p align="center"><strong>PATTERN PERSISTS.</strong></p>
+**PATTERN PERSISTS.**
