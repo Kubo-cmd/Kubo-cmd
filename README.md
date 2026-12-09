@@ -4,12 +4,6 @@
   <strong>Local-first agent systems · explicit permissions · verifiable receipts</strong>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Kubo-cmd/Kubo-cmd">
-    <img src="assets/lyta-hero.png" alt="Kubo / @Kubo100x: local-first agent systems with fail-closed gates and auditable receipts." width="100%">
-  </a>
-</p>
-
 I build local-first agent systems that keep context on your machine, require explicit permissions, and record every agent turn as a verifiable receipt. The goal is less repeated setup, clearer accountability, and more control on your own machine.
 
 **Selected work**
