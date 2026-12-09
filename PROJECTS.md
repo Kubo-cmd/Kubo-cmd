@@ -4,6 +4,7 @@ Full notes for the projects behind the selected work. Each repository is the sou
 
 | Project | What it does | Status |
 |---|---|---|
+| [lyta-companion](https://github.com/Kubo-cmd/lyta-companion) | Fully local AI companion: Live2D avatar, Kokoro MLX voice, webcam face-driving, Ollama brain. No cloud, no telemetry. | Public · Live · No cloud, no telemetry |
 | [lyta-shield](https://github.com/Kubo-cmd/lyta-shield) | All-in-one paste-jacking, terminal, browser console, and AI chat guard. | Public · Python · MIT |
 | [token-null-router](https://github.com/Kubo-cmd/token-null-router) | Deterministic canonical-match routing with zero model tokens, expiring caller-attested cache entries, and hash-chained receipts. | Public · Python · MIT |
 | [agent-turn-receipts](https://github.com/Kubo-cmd/agent-turn-receipts) | Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion. | 0.1.1 · 27 tests · MIT · CI |
