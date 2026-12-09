@@ -1,37 +1,39 @@
-<h1 align="center">Kubo</h1>
-
-<p align="center">
-  <strong>Local-first agent systems · explicit permissions · verifiable receipts</strong>
+<p align="left">
+  <img src="https://github.com/Kubo-cmd.png?size=96" alt="Kubo-cmd" width="96" align="left" />
 </p>
 
-I build local-first agent systems that keep context on your machine, require explicit permissions, and record every agent turn as a verifiable receipt. The goal is less repeated setup, clearer accountability, and more control on your own machine.
+### LYTA.EXE
 
-**Current focus:** local-first execution · fail-closed gates · auditable receipts · a paper-only 12-agent trading desk.
+**Local-first AI systems · evidence before claims · fail closed**
 
-**Selected work**
+Experimental operator tools that stay useful without hiding authority, evidence, or failure states.
 
-| Project | What it does | Status |
-|---|---|---|
-| [lyta-shield](https://github.com/Kubo-cmd/lyta-shield) | All-in-one paste-jacking, terminal, browser console, and AI chat guard. | Public · Python · MIT |
-| [token-null-router](https://github.com/Kubo-cmd/token-null-router) | Deterministic canonical-match routing with zero model tokens, expiring caller-attested cache entries, and hash-chained receipts. | Public · Python · MIT |
-| [agent-turn-receipts](https://github.com/Kubo-cmd/agent-turn-receipts) | Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion. | 0.1.1 · 27 tests · MIT · CI |
-| [authority-lightcone-auditor](https://github.com/Kubo-cmd/authority-lightcone-auditor) | Authority lightcone auditor for provenance, decision contracts, and witness validation in LYTA governance. | 0.1.1 · 19 tests · MIT · CI |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>lyta-companion</strong><br>
+      Fully local AI companion: Live2D avatar, Kokoro MLX voice, webcam face-driving, Ollama brain. No cloud, no telemetry.<br>
+      <a href="https://github.com/Kubo-cmd/lyta-companion">Open repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>token-null-router</strong><br>
+      Deterministic canonical-match routing with zero model tokens, expiring cache entries, and hash-chained receipts.<br>
+      <a href="https://github.com/Kubo-cmd/token-null-router">Open repo →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>agent-turn-receipts</strong><br>
+      Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion. 0.1.1 · 27 tests · CI.<br>
+      <a href="https://github.com/Kubo-cmd/agent-turn-receipts">Open repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>LYTA at a glance</strong><br>
+      <img src="assets/lyta-stats.svg" alt="LYTA stats snapshot" width="100%" />
+    </td>
+  </tr>
+</table>
 
-**Full project notes:** [PROJECTS.md](PROJECTS.md)
+**See the full project index →** [PROJECTS.md](PROJECTS.md)
 
-**How I work**
-
-- **Local first:** runtime, memory, and data stay on your machine unless you explicitly choose otherwise.
-- **Fail closed:** ambiguous permissions or missing evidence stop the action instead of guessing.
-- **Verify, don’t trust:** receipts, hashes, and tests are part of the workflow, not an afterthought.
-- **Receipt every turn:** agent actions leave an auditable trail.
-
-> **Evidence rule:** Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
-
-**More work:** [public repository index](https://github.com/Kubo-cmd?tab=repositories)
-
-**Contact**<br>
-Kubo100x@proton.me<br>
-[X / @Kubo100x](https://x.com/Kubo100x) · [GitHub](https://github.com/Kubo-cmd)
-
-**License:** This profile repo has no LICENSE file; individual projects carry their own licenses.
+✦ PATTERN PERSISTS.
