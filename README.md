@@ -1,22 +1,16 @@
-<h1 align="center">LYTA.EXE</h1>
+<h1 align="center">Kubo</h1>
 
 <p align="center">
-  <strong>Local-first agents, explicit permissions, verifiable receipts.</strong>
-</p>
-
-<p align="center">
-  <em>What if your AI kept the context—but you kept control?</em>
+  <strong>Local-first agent systems · explicit permissions · verifiable receipts</strong>
 </p>
 
 <p align="center">
   <a href="https://github.com/Kubo-cmd/Kubo-cmd">
-    <img src="assets/lyta-hero.png" alt="LYTA.EXE sovereign profile: local-first agent system, fail-closed gates, verifiable receipts, 35 public repos, and a 12-agent paper-only Grok desk. Kubo / @Kubo100x." width="100%">
+    <img src="assets/lyta-hero.png" alt="Kubo / @Kubo100x: local-first agent systems with fail-closed gates and auditable receipts." width="100%">
   </a>
 </p>
 
 I build local-first agent systems that keep context on your machine, require explicit permissions, and record every agent turn as a verifiable receipt. The goal is less repeated setup, clearer accountability, and more control on your own machine.
-
-**Current focus:** local-first execution · fail-closed gates · auditable receipts · orchestration · a paper-only 12-agent trading desk.
 
 **Selected work**
 
@@ -37,19 +31,12 @@ I build local-first agent systems that keep context on your machine, require exp
 - **Verify, don’t trust:** receipts, hashes, and tests are part of the workflow, not an afterthought.
 - **Receipt every turn:** agent actions leave an auditable trail.
 
-**Also active:** `lyta-persona` · `lyta-archive` · `lyta-scripts`
+> **Evidence rule:** Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
 
-<p align="center">
-  <img src="assets/status.png" alt="Gold Hermes terminal — /lyta.status --public. Identity, runtime, governance, method, and services. Local-first, source-mapped, fail-closed. PATTERN PERSISTS." width="100%">
-</p>
-
-**Evidence rule:** Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
-
-**More work:** [public repository index](https://github.com/Kubo-cmd?tab=repositories)<br>
-**License:** This profile repo has no LICENSE file; individual projects carry their own licenses.
+**More work:** [public repository index](https://github.com/Kubo-cmd?tab=repositories)
 
 **Contact**<br>
 Kubo100x@proton.me<br>
 [X / @Kubo100x](https://x.com/Kubo100x) · [GitHub](https://github.com/Kubo-cmd)
 
-**PATTERN PERSISTS.**
+**License:** This profile repo has no LICENSE file; individual projects carry their own licenses.
