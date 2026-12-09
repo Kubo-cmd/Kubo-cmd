@@ -1,4 +1,12 @@
-<h2 align="center">What if your AI kept the context—but you kept control?</h2>
+<h1 align="center">LYTA.EXE</h1>
+
+<p align="center">
+  <strong>Local-first agents, explicit permissions, verifiable receipts.</strong>
+</p>
+
+<p align="center">
+  What if your AI kept the context—but you kept control?
+</p>
 
 <p align="center">
   LYTA is a local-first agent system for people who want context retention, explicit permissions, and a verifiable record of what happened. It runs on your machine, keeps your data local, and treats every agent turn as a receipt.
@@ -10,6 +18,10 @@
 
 <p align="center">
   <strong>Local first. Fail closed. Verify, don’t trust. Receipt every turn.</strong>
+</p>
+
+<p align="center">
+  <strong>Design targets:</strong> local-first execution · explicit memory · governance gates · orchestration · auditable receipts.
 </p>
 
 <p align="center"><strong>Builds</strong></p>
@@ -59,8 +71,19 @@
 </p>
 
 <p align="center">
+  <strong>Evidence rule:</strong> Each repository shows its own implementation status, tests, limitations, and release evidence. This profile describes direction, not a blanket security certification.
+</p>
+
+<p align="center">
+  <strong>More work:</strong> <a href="https://github.com/Kubo-cmd?tab=repositories">public repository index</a><br>
+  <strong>License:</strong> This profile repo has no LICENSE file; individual projects carry their own licenses.
+</p>
+
+<p align="center">
   <strong>Contact</strong><br>
   <a href="mailto:Kubo100x@proton.me">Kubo100x@proton.me</a>  · 
   <a href="https://x.com/Kubo100x">X / @Kubo100x</a>  · 
   <a href="https://github.com/Kubo-cmd">GitHub</a>
 </p>
+
+<p align="center"><strong>PATTERN PERSISTS.</strong></p>
