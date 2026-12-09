@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/lyta-hero.png" alt="LYTA.EXE profile hero: a blonde character with a pink hat in a desert landscape, beside the text “Your AI keeps the context. You keep the control.”" width="100%">
-</p>
-
 <h2 align="center">What if your AI kept the context—but you kept control?</h2>
 
 <p align="center">
