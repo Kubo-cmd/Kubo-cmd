@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Kubo-cmd/Kubo-cmd">
-    <img src="assets/lyta-hero.png" alt="LYTA.EXE sovereign profile: local-first agent system, fail-closed gates, verifiable receipts, 35 public repos, 27+ tests, and a 12-agent paper-only Grok desk. Kubo / @Kubo100x." width="100%">
+    <img src="assets/lyta-hero.png" alt="LYTA.EXE sovereign profile: local-first agent system, fail-closed gates, verifiable receipts, 35 public repos, and a 12-agent paper-only Grok desk. Kubo / @Kubo100x." width="100%">
   </a>
 </p>
 
