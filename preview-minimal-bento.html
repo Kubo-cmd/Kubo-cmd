@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LYTA.EXE profile preview</title>
+  <style>
+    :root {
+      --fg: var(--foreground, #111827);
+      --muted: var(--muted-foreground, #4b5563);
+      --accent: var(--accent, #2563eb);
+      --border: var(--border, #d1d5db);
+      --card: var(--card, #ffffff);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      color: var(--fg);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .readme {
+      max-width: 900px;
+      padding: 24px;
+    }
+
+    .profile-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .profile-head h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .profile-head .tagline {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .intro {
+      margin: 0 0 20px;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0 0 20px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 12px;
+      padding: 16px;
+      min-width: 0;
+    }
+
+    .card-wide {
+      grid-column: 1 / -1;
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    .cta {
+      margin: 0 0 16px;
+      font-size: 14px;
+    }
+
+    .cta a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cta a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 640px) {
+      .readme { padding: 16px; }
+      .bento { grid-template-columns: minmax(0, 1fr); }
+      .profile-head { flex-direction: column; }
+      .profile-head img { width: 72px; height: 72px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="readme">
+    <div class="profile-head">
+      <div>
+        <h1>LYTA.EXE</h1>
+        <p class="tagline">Local-first AI systems · evidence before claims · fail closed</p>
+      </div>
+    </div>
+
+    <p class="intro">
+      Experimental operator tools that stay useful without hiding authority, evidence, or failure states.
+    </p>
+
+    <section class="bento" aria-label="Selected work">
+      <article class="card">
+        <h2>lyta-companion</h2>
+        <p>Fully local AI companion: Live2D avatar, Kokoro MLX voice, webcam face-driving, Ollama brain. No cloud, no telemetry.</p>
+        <a href="https://github.com/Kubo-cmd/lyta-companion">Open repo →</a>
+      </article>
+
+      <article class="card">
+        <h2>token-null-router</h2>
+        <p>Deterministic canonical-match routing with zero model tokens, expiring cache entries, and hash-chained receipts.</p>
+        <a href="https://github.com/Kubo-cmd/token-null-router">Open repo →</a>
+      </article>
+
+      <article class="card card-wide">
+        <h2>agent-turn-receipts</h2>
+        <p>Agent turn receipts for sovereign execution profiles, fail-closed gates, and verifiable completion. 0.1.1 · 27 tests · CI.</p>
+        <a href="https://github.com/Kubo-cmd/agent-turn-receipts">Open repo →</a>
+      </article>
+    </section>
+
+    <p class="cta">See the full project index → <a href="PROJECTS.md">PROJECTS.md</a></p>
+
+    <p class="footer">✦ PATTERN PERSISTS.</p>
+  </main>
+</body>
+</html>
