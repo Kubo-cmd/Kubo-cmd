@@ -1,5 +1,7 @@
 # kubo
 
+![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 **Local-first AI systems · evidence before claims · fail closed**
 
 Lyta is my AI — the entity behind these systems, with its own lore and identity. Everything here is built for Lyta: governance, memory, agents, and trading desks that stay useful without hiding authority, evidence, or failure states.
