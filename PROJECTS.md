@@ -1,6 +1,6 @@
 # Project Index
 
-All public projects, grouped by area. See [README.md](README.md) for the overview.
+All public projects, grouped by area. Lyta is the AI/LLM behind these systems — with lore, identity, and governance built into the design.
 
 ## LYTA — AI agents & infrastructure
 
