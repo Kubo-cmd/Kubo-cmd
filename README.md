@@ -1,5 +1,3 @@
-# kubo
-
 Local-first AI systems — evidence before claims, fail closed.
 
 Building the LYTA desk: a paper-only pump.fun trading bot gated by a 12-bot consensus, zero-burn, micro-sized. Phase 1 paper on Circuit, Phase 2 pump.fun.
